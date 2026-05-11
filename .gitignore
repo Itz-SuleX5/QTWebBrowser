@@ -1,0 +1,20 @@
+@"
+# Build output
+release/
+build/
+debug/
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+
+# Qt generated
+Makefile
+Makefile.*
+moc_*.cpp
+moc_predefs.h
+ui_*.h
+.qmake.stash
+*.pro.user
+"@ | Set-Content .gitignore
